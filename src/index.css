@@ -1,0 +1,22 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap");
+
+:root {
+  --dark-color: #181818;
+  --white-color: #faf9f6;
+  --btn-bg: #018749;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Outfit", sans-serif;
+}
+
+body {
+  background: #fff;
+}
+
+.container {
+  width: 1120px;
+}
